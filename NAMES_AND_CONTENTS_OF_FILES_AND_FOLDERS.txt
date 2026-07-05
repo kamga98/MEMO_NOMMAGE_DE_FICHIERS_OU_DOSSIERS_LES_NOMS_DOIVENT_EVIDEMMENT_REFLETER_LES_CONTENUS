@@ -1,10 +1,10 @@
 
 
-When you use a computer, you have to create a lot of files.
-If the name of a file is not associated with (or linked to) its
+When you use a computer, you have to create a lot of files and folders.
+If the name of a file or a folder is not associated with (or linked to) its
 contents, it means that the human being who has created this file
 has been a bit stupid.
-
+  
 Example : 
 
 - Let's take this file "OUR UNIVERSE AND ITS GALAXIES.txt". If the content talks about
