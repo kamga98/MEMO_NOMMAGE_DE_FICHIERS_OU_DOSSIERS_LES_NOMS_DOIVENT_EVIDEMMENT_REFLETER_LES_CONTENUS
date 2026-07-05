@@ -1,0 +1,17 @@
+
+
+When you use a computer, you have to create a lot of files.
+If the name of a file is not associated with (or linked to) its
+contents, it means that the human being who has created this file
+has been a bit stupid.
+
+Example : 
+
+- Let's take this file "OUR UNIVERSE AND ITS GALAXIES.txt". If the content talks about
+The Bakers of the city named Toulouse, it means that the man or woman (or software) 
+who (or that) has created the file has been stupid. 
+
+Note : Ce type d'erreurs de rapprochent des cas de "hors sujets" relatives aux dissertations
+d'étudiants ou d'élèves de la classe de terminal.
+ 
+    
